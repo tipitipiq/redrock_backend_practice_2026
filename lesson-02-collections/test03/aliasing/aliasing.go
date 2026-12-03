@@ -25,7 +25,9 @@ func Branch(base []string, a, b string) ([]string, []string) {
 	left := append([]string(nil),base...)
 	left = append(left, a)
 	right := append([]string(nil),base...)
-	right = append(right, b)
+	right 
+	
+	= append(right, b)
 	return left, right
 }
 
